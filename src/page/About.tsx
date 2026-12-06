@@ -36,7 +36,7 @@ export default function About() {
                   >
                     <a
                       className="flex space-x-3"
-                      href="https://app.notion.com/p/jin29/JIN-_-42ee3b2d1a498077b30ff2bf0332cf68?source=copy_link"
+                      href="https://jin29.notion.site/JIN-_-42ee3b2d1a498077b30ff2bf0332cf68"
                       target="_blank"
                       rel="noreferrer"
                       aria-label="resume-link"
