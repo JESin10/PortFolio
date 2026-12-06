@@ -9,16 +9,15 @@ import { loadImg } from "../assets/images";
 export default function About() {
   const [projects, setProjects] = useState([]);
 
-// useEffect(() => {
-//   const fetchData = async () => {
-//     const data = await getProjects();
-//     console.log('data:', data);
-//   };
+  // useEffect(() => {
+  //   const fetchData = async () => {
+  //     const data = await getProjects();
+  //     console.log('data:', data);
+  //   };
 
-//   fetchData();
-// }, []);
-  
-  
+  //   fetchData();
+  // }, []);
+
   return (
     <AboutMain id="about">
       <Title className="Title">About</Title>
@@ -37,7 +36,7 @@ export default function About() {
                   >
                     <a
                       className="flex space-x-3"
-                      href="https://jin29.notion.site/JIN-cc228b8b4a41409ab92466fae7658d80?source=copy_link"
+                      href="https://jin29.notion.site/JIN-_-42ee3b2d1a498077b30ff2bf0332cf68"
                       target="_blank"
                       rel="noreferrer"
                       aria-label="resume-link"
